@@ -1,0 +1,14 @@
+# Foundry
+/cache
+/out
+broadcast
+
+# Node.js
+node_modules
+.env
+dist
+build
+
+# Misc
+.DS_Store
+Thumbs.db
